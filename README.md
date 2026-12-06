@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://github.com/Iamm3taphorical">
     <img
-      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=03A062&center=true&vCenter=true&width=700&lines=Computer+Science+%26+Engineering+Student;Robotics+%26+AI+Enthusiast;Software+Developer+%26+System+Builder;IEEE+Research+Team+Member;AI+Data+Trainer+%40+SuperAnnotate;Always+Learning%2C+Building%2C+and+Shipping"
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=03A062&center=true&vCenter=true&width=700&lines=Computer+Science+%26+Engineering+Student;Robotics+%26+AI+Enthusiast;Software+Developer+%26+System+Builder;Former+IEEE+CS+Research+Team+Member;AI+Data+Trainer+%40+SuperAnnotate;Always+Learning%2C+Building%2C+and+Shipping"
       alt="Typing SVG"
     />
   </a>
@@ -36,7 +36,7 @@
 ---
 
 <p align="center">
-  <img src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="720" height="320" />
+  <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="720" height="320" alt="Animated coding illustration" />
 </p>
 
 ---
@@ -127,20 +127,20 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 
 ## Experience
 
-### [Square InformatiX Limited](https://www.e-home2u.com/) — Intern in Network & Communication Department *(Aug 2026 – Present)*
+### [Square InformatiX Limited](https://www.e-home2u.com/) — Intern in Network & Communication Department *(Aug 2026 – Nov 2026)*
 **Bangladesh | On-site**
 
-- Working as an intern in the Network & Communication Department, gaining practical experience in enterprise networking, communication systems, and IT infrastructure.
-- Supporting day-to-day technical operations and developing hands-on understanding of network and communication technologies.
+- Completed an internship in the Network & Communication Department, gaining practical experience in enterprise networking, communication systems, and IT infrastructure.
+- Supported day-to-day technical operations and developed a hands-on understanding of network and communication technologies.
 
 ---
 
-### [Acme AI](https://www.acmeai.tech/) — Quality Assurance Associate *(Jun 2026 – Present)*
+### [Acme AI](https://www.acmeai.tech/) — Quality Assurance Associate *(Jun 2026 – Sep 2026)*
 **Dhaka, Bangladesh | Hybrid**
 
-- Working in quality assurance and analysis, contributing to the evaluation and improvement of AI-driven systems and outputs.
-- Applying quality assurance standards and structured testing methodologies to identify issues and maintain output quality.
-- Collaborating on quality evaluation workflows while developing practical experience in AI-focused quality assurance.
+- Worked in quality assurance and analysis, contributing to the evaluation and improvement of AI-driven systems and outputs.
+- Applied quality assurance standards and structured testing methodologies to identify issues and maintain output quality.
+- Collaborated on quality evaluation workflows while developing practical experience in AI-focused quality assurance.
 
 ---
 
@@ -150,6 +150,7 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 - Training and supporting data annotation workflows for AI model development and evaluation.
 - Applying data annotation standards to maintain consistency, accuracy, and quality across training datasets.
 - Contributing to AI data preparation and evaluation workflows through structured annotation and quality-focused review.
+- Previously joined as a **Data Annotator Trainee** (Jun 2026).
 
 ---
 
@@ -158,24 +159,25 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 
 - Managing member engagement, recruitment, and team coordination within the club.
 - Contributing to research, technical initiatives, and development activities within the organization.
-- Previously served as **General Member and Executive of HR** (2024 – May 2025).
+- Also served as **Senior Executive of HR** (May 2026 – Present) and **Executive of HR** (May 2025 – Present). Previously a **General Member of HR** (2024 – May 2025).
 
 ---
 
-### [IEEE BRACU Student Branch](https://ieeebracu.com/) — Secretariat Associate of the IEEE BRAC University Student Branch Specialized Committee *(2026 – Present)*
+### [IEEE BRACU Student Branch](https://ieeebracu.com/) — Secretariat Associate of the IEEE BRAC University Student Branch Specialized Committee *(Jun 2026 – Present)*
 **Dhaka, Bangladesh**
 
 - Participating in technical events, research initiatives, and structured knowledge-sharing programs.
 - Contributing to student research collaboration across various initiatives.
+- Also a **General Member** of the branch since 2024.
 
 ---
 
-### Projukti Lipi — Co-Founder *(Aug 2025 – Present)*
+### Projukti Lipi — Co-Founder *(Aug 2025 – Feb 2026)*
 **Dhaka, Bangladesh**
 
 - Co-founded a student-led technology initiative promoting tech awareness and innovation among students.
-- Leading projects, community engagement, managing events and partnerships, and shaping engineering goals.
-- Overseeing operational and HR strategy while contributing to technical direction and streamlining workflows.
+- Led projects, community engagement, events, partnerships, and operational planning.
+- Oversaw HR strategy while contributing to technical direction and streamlining workflows.
 
 ---
 
@@ -187,11 +189,11 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 
 ---
 
-### [Robotics Club of BRAC University – ROBU](https://www.facebook.com/BRACU.Robotics.Club/) — Executive, HR Department *(Jun 2025 – Present)*
+### [Robotics Club of BRAC University – ROBU](https://www.facebook.com/BRACU.Robotics.Club/) — Executive, HR Department *(Jun 2026 – Present)*
 **Dhaka, Bangladesh**
 
 - Supporting innovation-focused robotics projects by streamlining HR operations and promoting effective collaboration.
-- Previously served as **General Member of HR** (Jun 2024 – Jun 2025).
+- Also listed as an **Apprentice of the HR Department** (Jun 2025 – Present). Previously served as **General Member of HR** (Jun 2024 – Jun 2025).
 
 ---
 
@@ -199,7 +201,7 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 **SECRETARIAT EXCOM 2025 | Hybrid**
 
 - Selected for a national-level research and leadership role under the IEEE CS Bangladesh Chapter.
-- Contributing to technical documentation, collaborative research, and innovation initiatives aligned with IEEE standards.
+- Contributed to technical documentation, collaborative research, and innovation initiatives aligned with IEEE standards.
 - Worked with a diverse executive team to support knowledge dissemination and large-scale technical programs.
 
 ---
@@ -236,7 +238,7 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 
 ---
 
-### [Quizzing Society of D.Boyzists](https://www.facebook.com/QSDB2016) — General Member *(2019 – 2020)*
+### [Quizzing Society of D.Boyzists](https://www.facebook.com/QSDB2016) — General Member *(2018 – 2019)*
 **Dhaka, Bangladesh**
 
 - Participated as a general member in quizzing and knowledge-based activities.
@@ -244,9 +246,19 @@ My approach centers on **clarity, modularity, collaboration, and long-term scala
 
 ---
 
-### Mohammadpur Government College Science Club — HR & Strategic Planner *(2021 – 2022)*
+### Mohammadpur Government College Science Club — Human Resource and Strategic Planner *(2020 – 2022)*
 
 - Led member engagement strategies and organised science and technology outreach programs.
+
+---
+
+## Education
+
+### [BRAC University](https://www.bracu.ac.bd/) — B.Eng. in Computer Science and Engineering *(May 2023 – 2027)*
+
+### Mohammadpur Government College, Dhaka — Higher Secondary Certificate, Science *(2020 – 2022)*
+
+### Dhanmondi Government Boys' High School — Secondary School Certificate, Science *(2017 – 2020)*
 
 ---
 
@@ -292,7 +304,7 @@ A browser-based calculator built with **TypeScript, JavaScript, and CSS**, featu
 
 ## Awards & Publications
 
-- **Best Game — [FootballVerse AI](https://lnkd.in/p/gie7B_4d):** Recognised as the **Best Game** among all entries created by the departments of the BRAC University Computer Club for showcase during the **BRAC University Club Fair – Summer 2026**.innovation, creativity, and technical excellence during the **BRAC University Club Fair- Summer 2026**.
+- **Best Game — [FootballVerse AI](https://lnkd.in/p/gie7B_4d):** Recognised as the **Best Game** among the entries showcased by the BRAC University Computer Club departments at the **BRAC University Club Fair – Summer 2026**, for its innovation, creativity, and technical execution.
 - **Top 8 Finalist — [AI Hackathon 2025](https://www.linkedin.com/feed/update/urn:li:activity:7383522576943468545/):** Built an AI Flood Management System (AFMS) with Team Null\_Pointers\_V3 — predicts floods, sends early SMS alerts, and helps communities prepare before disaster strikes.
 - **[Participant — National Robotics Championship (NRC)](https://www.linkedin.com/feed/update/urn:li:activity:7294717626667139074/)**
 - **[Participant — Traction Obhyudoy Robotics Competition](https://www.linkedin.com/feed/update/urn:li:activity:7303056970465378306/):** Competed in Prompt Engineering and Pathfinder (LFR Robot Competition) events at the national-level competition organised by the Robotics Club of BRAC University.
@@ -346,32 +358,22 @@ A browser-based calculator built with **TypeScript, JavaScript, and CSS**, featu
 
 ## GitHub Stats
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/Iamm3taphorical">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Iamm3taphorical&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-      </a>
-    </td>
-    <td align="center">
-      <a href="https://github.com/Iamm3taphorical">
-        <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Iamm3taphorical&layout=compact&theme=tokyonight&hide_border=true" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/Iamm3taphorical">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Iamm3taphorical&theme=tokyonight&hide_border=true" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/output/github-contribution-grid-snake-dark.svg" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/Iamm3taphorical">
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=Iamm3taphorical&show_icons=true&theme=tokyonight&hide_border=true" alt="Mahir's GitHub statistics" />
+  </a>
+  <a href="https://github.com/Iamm3taphorical">
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Iamm3taphorical&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./profile/streak.svg" alt="GitHub contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/output/github-contribution-grid-snake-dark.svg" alt="Snake animation over the GitHub contribution graph" />
+</p>
 
 ---
 
@@ -382,7 +384,9 @@ Open to collaboration on **robotics, AI systems, research, and full-stack softwa
 [mahirdyan30@gmail.com](mailto:mahirdyan30@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mahir-dyan-47b396310/) &nbsp;·&nbsp; [GitHub](https://github.com/Iamm3taphorical) &nbsp;·&nbsp; [Portfolio](https://iamm3taphorical.github.io/)
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Iamm3taphorical&label=Profile+Views&color=0e75b6&style=flat" />
+  <a href="https://komarev.com/ghpvc/?username=Iamm3taphorical&label=Profile+Views&color=0e75b6&style=flat">
+    <img src="https://komarev.com/ghpvc/?username=Iamm3taphorical&label=Profile+Views&color=0e75b6&style=flat" alt="GitHub profile views" loading="lazy" />
+  </a>
 </p>
 
 <div align="center">
@@ -393,57 +397,40 @@ Open to collaboration on **robotics, AI systems, research, and full-stack softwa
 
 ## Community Chess Tournament
 
-**Game is in progress.** This is open to ANYONE to play the next move. It's your turn! Move a white (hollow) piece.
+A fresh game is ready. Choose a legal move below, create the pre-filled GitHub Issue, and submit it. GitHub Actions validates the move, updates the board, and closes the issue automatically. The board and available moves refresh after each accepted move.
 
-|   | A | B | C | D | E | F | G | H |
-| - | - | - | - | - | - | - | - | - |
-| 8 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/r.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/n.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/b.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/q.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/k.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/b.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/r.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) |
-| 7 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) |
-| 6 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/n.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) |
-| 5 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) |
-| 4 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/p.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) |
-| 3 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) |
-| 2 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/blank.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/P.png) |
-| 1 | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/R.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/N.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/B.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/Q.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/K.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/B.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/N.png) | ![](https://raw.githubusercontent.com/Iamm3taphorical/Iamm3taphorical/main/chess_images/R.png) |
+**Status:** White to move.
 
-#### **WHITE (hollow):** It's your move... to choose _where_ to move...
+```text
+    A  B  C  D  E  F  G  H
+  +------------------------+
+8 | ♜  ♞  ♝  ♛  ♚  ♝  ♞  ♜ | 8
+7 | ♟  ♟  ♟  ♟  ♟  ♟  ♟  ♟ | 7
+6 | ·  ·  ·  ·  ·  ·  ·  · | 6
+5 | ·  ·  ·  ·  ·  ·  ·  · | 5
+4 | ·  ·  ·  ·  ·  ·  ·  · | 4
+3 | ·  ·  ·  ·  ·  ·  ·  · | 3
+2 | ♙  ♙  ♙  ♙  ♙  ♙  ♙  ♙ | 2
+1 | ♖  ♘  ♗  ♕  ♔  ♗  ♘  ♖ | 1
+  +------------------------+
+    A  B  C  D  E  F  G  H
+```
 
-| FROM | TO - _just click one of the links_ :) |
-| ---- | -- |
-| **A1** | [A2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca1a2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [A3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca1a3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [A4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca1a4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **A5** | [A6](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca5a6%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **B1** | [A3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1a3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [C3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1c3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [D2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1d2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **B2** | [B3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [B4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **C1** | [D2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc1d2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **D1** | [A4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1a4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [B3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1b3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [C2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1c2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [D2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1d2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [D3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1d3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [E2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1e2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [F3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1f3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [G4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1g4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [H5](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd1h5%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **D4** | [D5](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd4d5%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [E5](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd4e5%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **E1** | [D2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce1d2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [E2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce1e2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **E3** | [E4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce3e4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **F1** | [C4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf1c4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [D3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf1d3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [E2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf1e2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **F2** | [F3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [F4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **G1** | [E2](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1e2%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [F3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1f3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [H3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1h3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **G2** | [G3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [G4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
-| **H2** | [H3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h3%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) , [H4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h4%7C0&body=Just+push+%27Submit+new+issue%27.+You+don%27t+need+to+do+anything+else.) |
+**Available opening moves**
 
-**How this works:** When you click a link, it opens a GitHub Issue. Just push "Create New Issue". That triggers a workflow that updates this board.
+| From | Legal moves |
+|---|---|
+| A2 | [a3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca2a3&body=Submit+this+issue+to+play+the+move.) · [a4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca2a4&body=Submit+this+issue+to+play+the+move.) |
+| B1 | [Na3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1a3&body=Submit+this+issue+to+play+the+move.) · [Nc3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1c3&body=Submit+this+issue+to+play+the+move.) |
+| B2 | [b3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b3&body=Submit+this+issue+to+play+the+move.) · [b4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b4&body=Submit+this+issue+to+play+the+move.) |
+| C2 | [c3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc2c3&body=Submit+this+issue+to+play+the+move.) · [c4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc2c4&body=Submit+this+issue+to+play+the+move.) |
+| D2 | [d3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd2d3&body=Submit+this+issue+to+play+the+move.) · [d4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd2d4&body=Submit+this+issue+to+play+the+move.) |
+| E2 | [e3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce2e3&body=Submit+this+issue+to+play+the+move.) · [e4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce2e4&body=Submit+this+issue+to+play+the+move.) |
+| F2 | [f3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f3&body=Submit+this+issue+to+play+the+move.) · [f4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f4&body=Submit+this+issue+to+play+the+move.) |
+| G1 | [Nf3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1f3&body=Submit+this+issue+to+play+the+move.) · [Nh3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1h3&body=Submit+this+issue+to+play+the+move.) |
+| G2 | [g3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g3&body=Submit+this+issue+to+play+the+move.) · [g4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g4&body=Submit+this+issue+to+play+the+move.) |
+| H2 | [h3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h3&body=Submit+this+issue+to+play+the+move.) · [h4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h4&body=Submit+this+issue+to+play+the+move.) |
 
-**Last few moves, this game**
-
-| Move  | Who |
-| ----- | --- |
-| H8 to G8 | [@Iamm3taphorical](https://github.com/Iamm3taphorical) |
-| E2 to E3 | [@aerotoshiro](https://github.com/aerotoshiro) |
-| D5 to C4 | [@nihedevotee](https://github.com/nihedevotee) |
-| D2 to D4 | [@Iamm3taphorical](https://github.com/Iamm3taphorical) |
-| G8 to F6 | [@nihedevotee](https://github.com/nihedevotee) |
-
-**Top 20 Leaderboard**
-
-| Moves | Who |
-| ----- | --- |
-| 5 | [@Iamm3taphorical](https://github.com/Iamm3taphorical) |
-| 2 | [@Al-Saihan](https://github.com/Al-Saihan) |
-| 2 | [@nihedevotee](https://github.com/nihedevotee) |
-| 1 | [@aerotoshiro](https://github.com/aerotoshiro) |
+> This board is updated by `.github/workflows/profile-chess.yml`. If a move is rejected, the issue receives an explanation and the position stays unchanged.
 
 <!-- CHESS_END -->
