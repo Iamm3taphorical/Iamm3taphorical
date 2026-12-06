@@ -12,10 +12,12 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 import chess
+import chess.svg
 
 ROOT = Path(__file__).resolve().parents[1]
 README = ROOT / "README.md"
 STATE = ROOT / "chess" / "state.json"
+BOARD_SVG = ROOT / "chess" / "board.svg"
 START_FEN = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
 START_MARKER = "<!-- CHESS_START -->"
 END_MARKER = "<!-- CHESS_END -->"
@@ -61,16 +63,25 @@ def make_issue_link(owner: str, repo: str, move: chess.Move) -> str:
 
 
 def render_board(board: chess.Board) -> str:
-    lines = ["```text", "    A  B  C  D  E  F  G  H", "  +------------------------+"]
-    for rank in range(7, -1, -1):
-        cells = []
-        for file in range(8):
-            piece = board.piece_at(chess.square(file, rank))
-            cells.append(piece.unicode_symbol() if piece else "·")
-        lines.append(f"{rank + 1} | " + "  ".join(cells) + f" | {rank + 1}")
-    lines.extend(["  +------------------------+", "    A  B  C  D  E  F  G  H", "```"])
-    return "\n".join(lines)
-
+    """Write a full-size, self-contained SVG board and return its README embed."""
+    svg = chess.svg.board(
+        board=board,
+        size=640,
+        coordinates=True,
+        colors={
+            "square light": "#F0D9B5",
+            "square dark": "#B58863",
+            "margin": "#252A34",
+            "coord": "#F8F9FA",
+        },
+    )
+    BOARD_SVG.parent.mkdir(parents=True, exist_ok=True)
+    BOARD_SVG.write_text(svg, encoding="utf-8")
+    return (
+        '<p align="center">\\n'
+        '  <img src="./chess/board.svg" alt="Community chess board" width="640" />\\n'
+        '</p>'
+    )
 
 def render_section(state: dict, board: chess.Board) -> str:
     owner = os.getenv("GITHUB_REPOSITORY_OWNER", "Iamm3taphorical")

@@ -401,20 +401,9 @@ Choose a legal move below, create the pre-filled GitHub Issue, and submit it. Gi
 
 **Status:** White to move.
 
-```text
-    A  B  C  D  E  F  G  H
-  +------------------------+
-8 | ♜  ♞  ♝  ♛  ♚  ♝  ♞  ♜ | 8
-7 | ♟  ♟  ♟  ♟  ♟  ♟  ♟  ♟ | 7
-6 | ·  ·  ·  ·  ·  ·  ·  · | 6
-5 | ·  ·  ·  ·  ·  ·  ·  · | 5
-4 | ·  ·  ·  ·  ·  ·  ·  · | 4
-3 | ·  ·  ·  ·  ·  ·  ·  · | 3
-2 | ♙  ♙  ♙  ♙  ♙  ♙  ♙  ♙ | 2
-1 | ♖  ♘  ♗  ♕  ♔  ♗  ♘  ♖ | 1
-  +------------------------+
-    A  B  C  D  E  F  G  H
-```
+<p align="center">
+  <img src="./chess/board.svg" alt="Community chess board" width="640" />
+</p>
 
 **Available legal moves**
 
