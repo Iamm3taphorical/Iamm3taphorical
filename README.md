@@ -397,7 +397,7 @@ Open to collaboration on **robotics, AI systems, research, and full-stack softwa
 
 ## Community Chess Tournament
 
-A fresh game is ready. Choose a legal move below, create the pre-filled GitHub Issue, and submit it. GitHub Actions validates the move, updates the board, and closes the issue automatically. The board and available moves refresh after each accepted move.
+Choose a legal move below, create the pre-filled GitHub Issue, and submit it. GitHub Actions validates the move, updates the board, and closes the issue automatically.
 
 **Status:** White to move.
 
@@ -416,21 +416,21 @@ A fresh game is ready. Choose a legal move below, create the pre-filled GitHub I
     A  B  C  D  E  F  G  H
 ```
 
-**Available opening moves**
+**Available legal moves**
 
 | From | Legal moves |
 |---|---|
-| A2 | [a3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca2a3&body=Submit+this+issue+to+play+the+move.) · [a4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca2a4&body=Submit+this+issue+to+play+the+move.) |
-| B1 | [Na3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1a3&body=Submit+this+issue+to+play+the+move.) · [Nc3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1c3&body=Submit+this+issue+to+play+the+move.) |
-| B2 | [b3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b3&body=Submit+this+issue+to+play+the+move.) · [b4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b4&body=Submit+this+issue+to+play+the+move.) |
-| C2 | [c3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc2c3&body=Submit+this+issue+to+play+the+move.) · [c4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc2c4&body=Submit+this+issue+to+play+the+move.) |
-| D2 | [d3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd2d3&body=Submit+this+issue+to+play+the+move.) · [d4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd2d4&body=Submit+this+issue+to+play+the+move.) |
-| E2 | [e3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce2e3&body=Submit+this+issue+to+play+the+move.) · [e4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce2e4&body=Submit+this+issue+to+play+the+move.) |
-| F2 | [f3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f3&body=Submit+this+issue+to+play+the+move.) · [f4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f4&body=Submit+this+issue+to+play+the+move.) |
-| G1 | [Nf3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1f3&body=Submit+this+issue+to+play+the+move.) · [Nh3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1h3&body=Submit+this+issue+to+play+the+move.) |
-| G2 | [g3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g3&body=Submit+this+issue+to+play+the+move.) · [g4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g4&body=Submit+this+issue+to+play+the+move.) |
-| H2 | [h3](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h3&body=Submit+this+issue+to+play+the+move.) · [h4](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h4&body=Submit+this+issue+to+play+the+move.) |
+| B1 | [a3 (Na3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1a3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [c3 (Nc3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb1c3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| G1 | [f3 (Nf3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1f3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [h3 (Nh3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg1h3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| A2 | [a3 (a3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca2a3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [a4 (a4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ca2a4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| B2 | [b3 (b3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [b4 (b4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cb2b4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| C2 | [c3 (c3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc2c3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [c4 (c4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cc2c4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| D2 | [d3 (d3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd2d3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [d4 (d4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cd2d4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| E2 | [e3 (e3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce2e3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [e4 (e4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ce2e4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| F2 | [f3 (f3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [f4 (f4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cf2f4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| G2 | [g3 (g3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [g4 (g4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Cg2g4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
+| H2 | [h3 (h3)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h3&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) · [h4 (h4)](https://github.com/Iamm3taphorical/Iamm3taphorical/issues/new?title=chess%7Cmove%7Ch2h4&body=Submit+this+issue+to+play+the+selected+legal+move.+The+move+is+checked+against+the+latest+board+position.) |
 
-> This board is updated by `.github/workflows/profile-chess.yml`. If a move is rejected, the issue receives an explanation and the position stays unchanged.
+> Moves are validated with `python-chess`; illegal, stale, or out-of-turn moves are rejected without changing the board.
 
 <!-- CHESS_END -->
