@@ -1,4 +1,11 @@
 {
   "start_fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
-  "moves": []
+  "moves": [
+    {
+      "uci": "b1a3",
+      "san": "Na3",
+      "player": "Iamm3taphorical",
+      "played_at": "2026-12-06T17:14:29+00:00"
+    }
+  ]
 }
