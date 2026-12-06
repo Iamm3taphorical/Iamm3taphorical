@@ -401,9 +401,7 @@ Choose a legal move below, create the pre-filled GitHub Issue, and submit it. Gi
 
 **Status:** White to move.
 
-<p align="center">
-  <img src="./chess/board.svg" alt="Community chess board" width="640" />
-</p>
+<p align="center">\n  <img src="./chess/board.svg" alt="Community chess board" width="640" />\n</p>
 
 **Available legal moves**
 
