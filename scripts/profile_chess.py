@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import os
 import sys
@@ -77,11 +78,12 @@ def render_board(board: chess.Board) -> str:
     )
     BOARD_SVG.parent.mkdir(parents=True, exist_ok=True)
     BOARD_SVG.write_text(svg, encoding="utf-8")
-    return (
-        '<p align="center">\\n'
-        '  <img src="./chess/board.svg" alt="Community chess board" width="640" />\\n'
-        '</p>'
-    )
+    version = hashlib.sha256(board.fen().encode("utf-8")).hexdigest()[:12]
+    return "\n".join([
+        '<p align="center">',
+        f'  <img src="./chess/board.svg?v={version}" alt="Community chess board" width="640" />',
+        '</p>',
+    ])
 
 def render_section(state: dict, board: chess.Board) -> str:
     owner = os.getenv("GITHUB_REPOSITORY_OWNER", "Iamm3taphorical")
