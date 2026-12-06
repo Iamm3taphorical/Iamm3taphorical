@@ -1,0 +1,46 @@
+name: Update GitHub streak statistics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-streak.yml"
+  schedule:
+    - cron: "23 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-streak-statistics
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Generate streak SVG
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=Iamm3taphorical&theme=tokyonight&hide_border=true&timezone=Asia%2FDhaka
+          path: profile/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit updated streak SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add profile/streak.svg
+          if git diff --cached --quiet; then
+            echo "Streak SVG has not changed."
+            exit 0
+          fi
+          git commit -m "chore: update GitHub streak statistics"
+          git push origin HEAD:main
