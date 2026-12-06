@@ -377,12 +377,6 @@ A browser-based calculator built with **TypeScript, JavaScript, and CSS**, featu
 
 ---
 
-## Let's Collaborate
-
-Open to collaboration on **robotics, AI systems, research, and full-stack software projects**.
-
-[mahirdyan30@gmail.com](mailto:mahirdyan30@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mahir-dyan-47b396310/) &nbsp;·&nbsp; [GitHub](https://github.com/Iamm3taphorical) &nbsp;·&nbsp; [Portfolio](https://iamm3taphorical.github.io/)
-
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=Iamm3taphorical&label=Profile+Views&color=0e75b6&style=flat">
     <img src="https://komarev.com/ghpvc/?username=Iamm3taphorical&label=Profile+Views&color=0e75b6&style=flat" alt="GitHub profile views" loading="lazy" />
