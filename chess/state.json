@@ -18,6 +18,12 @@
       "san": "c4",
       "player": "Iamm3taphorical",
       "played_at": "2026-12-29T21:23:47+00:00"
+    },
+    {
+      "uci": "b8c6",
+      "san": "Nc6",
+      "player": "nihedevotee",
+      "played_at": "2027-01-02T00:32:22+00:00"
     }
   ]
 }
